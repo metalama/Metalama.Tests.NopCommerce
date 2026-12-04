@@ -1,9 +1,9 @@
 <Project>
   <PropertyGroup>
-    <MetalamaVersion Condition="'$(MetalamaVersion)' == ''">2027.0.11-preview</MetalamaVersion>
-    <MetalamaCompilerVersion Condition="'$(MetalamaCompilerVersion)' == ''">2027.0.7-preview</MetalamaCompilerVersion>
-    <MetalamaTestsNopCommerceReleaseVersion>4.5.76</MetalamaTestsNopCommerceReleaseVersion>
-    <MetalamaTestsNopCommerceReleaseMainVersion>4.5.76</MetalamaTestsNopCommerceReleaseMainVersion>
-    <BackstageVersion Condition="'$(BackstageVersion)' == ''">2027.0.12-preview</BackstageVersion>
+    <MetalamaVersion Condition="'$(MetalamaVersion)' == ''">2027.0.12-rc</MetalamaVersion>
+    <MetalamaCompilerVersion Condition="'$(MetalamaCompilerVersion)' == ''">2027.0.8-rc</MetalamaCompilerVersion>
+    <MetalamaTestsNopCommerceReleaseVersion>4.5.77</MetalamaTestsNopCommerceReleaseVersion>
+    <MetalamaTestsNopCommerceReleaseMainVersion>4.5.77</MetalamaTestsNopCommerceReleaseMainVersion>
+    <BackstageVersion Condition="'$(BackstageVersion)' == ''">2027.0.13-rc</BackstageVersion>
   </PropertyGroup>
 </Project>
