@@ -2,8 +2,8 @@
   <PropertyGroup>
     <MetalamaVersion Condition="'$(MetalamaVersion)' == ''">2027.0.13-rc</MetalamaVersion>
     <MetalamaCompilerVersion Condition="'$(MetalamaCompilerVersion)' == ''">2027.0.9-rc</MetalamaCompilerVersion>
-    <MetalamaTestsNopCommerceReleaseVersion>4.5.78</MetalamaTestsNopCommerceReleaseVersion>
-    <MetalamaTestsNopCommerceReleaseMainVersion>4.5.78</MetalamaTestsNopCommerceReleaseMainVersion>
+    <MetalamaTestsNopCommerceReleaseVersion>4.5.79</MetalamaTestsNopCommerceReleaseVersion>
+    <MetalamaTestsNopCommerceReleaseMainVersion>4.5.79</MetalamaTestsNopCommerceReleaseMainVersion>
     <BackstageVersion Condition="'$(BackstageVersion)' == ''">2027.0.14-rc</BackstageVersion>
   </PropertyGroup>
 </Project>
